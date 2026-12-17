@@ -2,7 +2,7 @@ Quick Notes
 
 Quick Notes is a simple web application that allows users to write and save notes. It is useful for anyone who wants to store short notes easily.
 
-"Screenshot" (screenshot.png)
+![Screenshot](screenshot.png)
 
 Built with
 
